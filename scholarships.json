@@ -1,19 +1,6 @@
 {
-  "last_updated": "2026-11-30T19:47:09.998720-05:00",
+  "last_updated": "2026-12-07T20:03:24.205391-05:00",
   "scholarships": [
-    {
-      "name": "Dell Scholars Program",
-      "amount": "$20,000 plus laptop and support",
-      "description": "For students who demonstrate the drive to succeed despite facing difficult circumstances. Includes ongoing support resources through college.",
-      "sponsor": "Michael and Susan Dell Foundation",
-      "deadline": "2026-12-01",
-      "tags": [
-        "national",
-        "need",
-        "firstgen"
-      ],
-      "url": "https://www.dellscholars.org/scholarship/"
-    },
     {
       "name": "Burger King Scholars Program",
       "amount": "Up to $50,000",
@@ -63,33 +50,6 @@
       "url": "https://www.ronbrown.org/section/apply/program-description"
     },
     {
-      "name": "Scholastic Arts and Writing Awards",
-      "amount": "$500-$10,000",
-      "description": "National competition recognizing artistic and literary talent in high school students with regional and national award levels.",
-      "sponsor": "Alliance for Young Artists & Writers",
-      "deadline": "2027-01-24",
-      "tags": [
-        "national",
-        "arts",
-        "merit"
-      ],
-      "url": "https://www.scholastic.com/awards"
-    },
-    {
-      "name": "Jack Kent Cooke Foundation Undergraduate Scholarship",
-      "amount": "$40,000+",
-      "description": "Highly competitive national scholarship for high school students with exceptional academic ability and financial need, including first-generation students.",
-      "sponsor": "Jack Kent Cooke Foundation",
-      "deadline": "2027-01-30",
-      "tags": [
-        "national",
-        "need",
-        "merit",
-        "firstgen"
-      ],
-      "url": "https://www.jkcf.org/scholarship-programs/undergraduate-scholarship"
-    },
-    {
       "name": "KCUR Missouri Valley Journalism Scholarship",
       "amount": "$2,000",
       "description": "For Kansas and Missouri students pursuing journalism, communications, or media studies. Includes mentorship with KCUR public radio staff.",
@@ -100,6 +60,18 @@
         "arts"
       ],
       "url": "https://www.kcur.org/"
+    },
+    {
+      "name": "USA Today All-USA Academic Team Scholarship",
+      "amount": "$2,500",
+      "description": "National scholarship recognizing academic excellence, community service, and leadership. Open to all high school seniors nationwide including Kansas students.",
+      "sponsor": "USA Today",
+      "deadline": "2027-01-31",
+      "tags": [
+        "national",
+        "merit"
+      ],
+      "url": "https://www.usatoday.com/story/news/education/all-usa/"
     },
     {
       "name": "Kansas 4-H Foundation Scholarship",
@@ -124,6 +96,19 @@
         "merit"
       ],
       "url": "https://www.kgfa.org/"
+    },
+    {
+      "name": "Christopherson Family Music Scholarship",
+      "amount": "$3,000",
+      "description": "Kansas-based scholarship for high school musicians pursuing music education or performance. Open to all instruments and voice students.",
+      "sponsor": "Christopherson Family Foundation",
+      "deadline": "2027-02-01",
+      "tags": [
+        "kansas",
+        "arts",
+        "merit"
+      ],
+      "url": "https://www.cfmusicscholar.org"
     },
     {
       "name": "Davidson Fellows Scholarship",
@@ -153,28 +138,29 @@
       "url": "https://www.hsf.net/scholarship"
     },
     {
-      "name": "Kansas Future Teachers Scholarship",
-      "amount": "$1,500",
-      "description": "Scholarship for Kansas high school students planning to pursue teaching degrees in critical shortage areas including math, science, and special education.",
-      "sponsor": "Kansas Department of Education",
+      "name": "Kansas Farm Bureau Scholarship",
+      "amount": "$1,000",
+      "description": "Scholarship for Kansas high school seniors pursuing agriculture, agricultural business, or agricultural education. Preference given to Farm Bureau member families.",
+      "sponsor": "Kansas Farm Bureau",
       "deadline": "2027-02-15",
       "tags": [
         "kansas",
         "merit"
       ],
-      "url": "https://www.kansasregents.org/scholars/teacher-scholarship"
+      "url": "https://www.kfb.org/AboutUs/Scholarships"
     },
     {
-      "name": "FFA Scholarship Fund",
-      "amount": "$1,000-$5,000",
-      "description": "Multiple scholarships for Kansas FFA members pursuing agriculture, agribusiness, or agricultural science education.",
-      "sponsor": "Kansas FFA Foundation",
+      "name": "Service to Agriculture Scholarship",
+      "amount": "$2,000",
+      "description": "National scholarship for students interested in agricultural careers, sustainable farming, or agricultural technology. Open to all states including Kansas.",
+      "sponsor": "National FFA Organization",
       "deadline": "2027-02-15",
       "tags": [
-        "kansas",
+        "national",
+        "stem",
         "merit"
       ],
-      "url": "https://www.kansasffa.org/scholarships"
+      "url": "https://www.ffa.org/the- istorie-of-ffa-scholarships/"
     },
     {
       "name": "Kansas City Royals Baseball Scholarship",
@@ -202,16 +188,17 @@
       "url": "https://sunflowerfoundation.org/"
     },
     {
-      "name": "Kansas Rural Community Foundation Scholar Award",
-      "amount": "$1,000-$3,000",
-      "description": "Supports students from rural Kansas communities committed to returning to serve agriculture or rural-based professions.",
-      "sponsor": "Kansas Rural Community Foundation",
+      "name": "Torch Energy Scholarship",
+      "amount": "$2,500",
+      "description": "Available to Kansas students pursuing careers in energy, engineering, or related fields. Special consideration for students from rural Kansas communities.",
+      "sponsor": "Torch Energy Foundation",
       "deadline": "2027-02-28",
       "tags": [
         "kansas",
+        "stem",
         "merit"
       ],
-      "url": "https://www.krcf.org/scholarships"
+      "url": "https://www.torchenergy.com/community/scholarship"
     },
     {
       "name": "Kansas Rural Water Association Scholarship",
@@ -226,18 +213,6 @@
       "url": "https://www.krwa.net/"
     },
     {
-      "name": "Midwest Student Leadership Awards",
-      "amount": "$2,000",
-      "description": "Recognizes high school students demonstrating exceptional leadership in their communities through volunteer work and civic engagement.",
-      "sponsor": "Midwest Scholarship Foundation",
-      "deadline": "2027-03-01",
-      "tags": [
-        "national",
-        "merit"
-      ],
-      "url": "https://www.midwestscholarships.org/leadership-awards"
-    },
-    {
       "name": "Kansas Masonic Foundation Scholarship",
       "amount": "$2,000",
       "description": "For Kansas high school seniors with academic achievement and community involvement. Multiple awards given annually across the state.",
@@ -250,42 +225,29 @@
       "url": "https://kansasmasons.org/"
     },
     {
-      "name": "First Generation Forward Scholarship",
-      "amount": "$2,500",
-      "description": "National scholarship exclusively for first-generation college students demonstrating financial need and academic promise.",
-      "sponsor": "College Forward Foundation",
+      "name": "Kansas Knights of Columbus Scholarship",
+      "amount": "$1,000",
+      "description": "Scholarship available to Catholic high school seniors in Kansas. Preference for students planning to attend Catholic colleges or universities.",
+      "sponsor": "Kansas Knights of Columbus",
       "deadline": "2027-03-15",
       "tags": [
-        "national",
-        "firstgen",
-        "need"
+        "kansas",
+        "merit"
       ],
-      "url": "https://www.collegeforward.org/scholarships"
+      "url": "https://www.kofc.org/en/members/benefits/scholarships/index.html"
     },
     {
-      "name": "Rotary Student Leadership Award",
-      "amount": "$1,500",
-      "description": "Kansas and regional Rotary clubs award scholarships to students demonstrating community service and leadership potential.",
-      "sponsor": "Rotary Club of Kansas",
+      "name": "Community Leaders of Tomorrow Scholarship",
+      "amount": "$2,500",
+      "description": "National scholarship emphasizing community service, volunteer work, and leadership potential. Essay required on making a difference in your community.",
+      "sponsor": "Campus Compact",
       "deadline": "2027-03-20",
       "tags": [
-        "kansas",
-        "merit"
+        "national",
+        "merit",
+        "essay"
       ],
-      "url": "https://www.rotary.org/en/our-programs/youth-programs"
-    },
-    {
-      "name": "Kansas Women in STEM Scholarship",
-      "amount": "$2,000",
-      "description": "Encourages young women in Kansas to pursue degrees in science, technology, engineering, and mathematics fields.",
-      "sponsor": "Kansas STEM Alliance",
-      "deadline": "2027-03-30",
-      "tags": [
-        "kansas",
-        "stem",
-        "merit"
-      ],
-      "url": "https://www.kansasstem.org/scholarships"
+      "url": "https://www.compact.org/scholarships"
     },
     {
       "name": "Kansas Ethnic Minority Scholarship",
@@ -301,16 +263,29 @@
       "url": "https://www.kansasregents.org/students/student_financial_aid/scholarships_and_grants"
     },
     {
-      "name": "Hispanic Heritage Scholars Program",
-      "amount": "$1,000-$3,500",
-      "description": "National scholarship supporting Hispanic and Latino students pursuing higher education with focus on leadership and community engagement.",
-      "sponsor": "Hispanic Heritage Foundation",
+      "name": "Hines Veterans' Family Scholarship",
+      "amount": "$1,500",
+      "description": "Kansas-specific scholarship for children and grandchildren of military veterans. Available to high school seniors with veteran family members.",
+      "sponsor": "Hines Veterans Foundation of Kansas",
+      "deadline": "2027-04-01",
+      "tags": [
+        "kansas",
+        "merit"
+      ],
+      "url": "https://www.hinesmemorial.org/scholarships"
+    },
+    {
+      "name": "First Generation Scholarship Program",
+      "amount": "$2,000",
+      "description": "National scholarship designed specifically for first-generation college students. No essay required, need-based consideration available.",
+      "sponsor": "College Board",
       "deadline": "2027-04-15",
       "tags": [
         "national",
-        "merit"
+        "firstgen",
+        "need"
       ],
-      "url": "https://www.hispanicheritage.org/programs/scholars"
+      "url": "https://www.collegeboard.org/students/pay-for-college/scholarships"
     }
   ]
 }
